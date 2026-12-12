@@ -1,2 +1,0 @@
-error_rate_difference,ci_lower,ci_upper,n_domains,n_domains_with_discordant_urls,n_domains_with_nonzero_net_difference,n_test_urls,method,seed,resamples,confidence_level,estimand
-0.00034011436345471167,3.887505113461374e-05,0.0007034759064601336,35101,38,38,47043,paired registered-domain cluster percentile bootstrap,2026,10000,0.95,URL-weighted error rate for uncertainty minus error rate for learned benefit

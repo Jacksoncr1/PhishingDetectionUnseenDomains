@@ -1,0 +1,2 @@
+# Preserve the original Phase 5 README checksum across platforms.
+/docs/phase3.md -text

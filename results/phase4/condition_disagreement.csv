@@ -1,5 +1,0 @@
-n_validation,both_correct,stage1_errors_corrected,stage1_correct_harmed,both_wrong,stage1_errors,stage2_errors,net_error_reduction,stage1_errors_conf_ge_90,stage1_errors_conf_ge_95,stage1_errors_conf_ge_99,split,condition
-47074,46884,180,3,7,187,10,177,92,70,43,random,original
-47074,46759,256,53,6,262,59,203,67,39,0,random,no_https
-50240,50068,163,7,2,165,9,156,88,69,42,domain,original
-50240,49919,268,51,2,270,53,217,57,38,0,domain,no_https
