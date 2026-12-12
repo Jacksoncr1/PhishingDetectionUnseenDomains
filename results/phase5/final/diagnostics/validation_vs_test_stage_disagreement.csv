@@ -1,0 +1,5 @@
+n_validation_validation,both_correct_validation,stage1_errors_corrected_validation,stage1_correct_harmed_validation,both_wrong_validation,stage1_errors_validation,stage2_errors_validation,net_error_reduction_validation,stage1_errors_conf_ge_90_validation,stage1_errors_conf_ge_95_validation,stage1_errors_conf_ge_99_validation,split,condition,n_validation_test,both_correct_test,stage1_errors_corrected_test,stage1_correct_harmed_test,both_wrong_test,stage1_errors_test,stage2_errors_test,net_error_reduction_test,stage1_errors_conf_ge_90_test,stage1_errors_conf_ge_95_test,stage1_errors_conf_ge_99_test
+47074,46884,180,3,7,187,10,177,92,70,43,random,original,47074,46902,161,8,3,164,11,153,85,68,40
+47074,46759,256,53,6,262,59,203,67,39,0,random,no_https,47074,46788,243,39,4,247,43,204,60,36,0
+50240,50068,163,7,2,165,9,156,88,69,42,domain,original,47043,46840,187,12,4,191,16,175,102,90,50
+50240,49919,268,51,2,270,53,217,57,38,0,domain,no_https,47043,46729,234,76,4,238,80,158,67,33,2
